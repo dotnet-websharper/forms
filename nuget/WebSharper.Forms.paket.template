@@ -13,6 +13,7 @@ tags
     WebSharper Web JavaScript F# C# FSharp CSharp
 files
     ../WebSharper.Forms/bin/Release/netstandard2.0/WebSharper.Forms.dll ==> lib/netstandard2.0
+    ../WebSharper.Forms/bin/Release/netstandard2.0/WebSharper.Forms.websharper ==> lib/netstandard2.0
     ../WebSharper.Forms/bin/Release/netstandard2.0/WebSharper.Forms.xml ==> lib/netstandard2.0
 dependencies
     framework: netstandard2.0
